@@ -1,0 +1,7 @@
+{
+  "name": "nexo-conceito",
+  "private": true,
+  "type": "module",
+  "scripts": { "montar": "node montar.mjs" },
+  "devDependencies": { "esbuild": "^0.28.2" }
+}
